@@ -1,5 +1,5 @@
 export const site = 'https://sushi-yonekura-kokubuncho.vercel.app';
-export const name = '鮨よねくら｜仙台 国分町 寿司';
+export const name = "鮨よねくら｜仙台 国分町 寿司";
 export const address = '宮城県仙台市青葉区立町１４−４ プラスワンビル 101';
 export const phone = '022-712-8508';
 export const map = 'https://www.google.com/maps?cid=11516706439513673614';
@@ -34,7 +34,7 @@ export const faq = [
  ['What are the opening hours?','Monday to Friday: 17:30–24:00. Saturday: 17:30–23:00. Closed on Sundays and Japanese public holidays. Please check with the restaurant for occasional schedule changes.'],
 ];
 const areasJa=['仙台','仙台市','宮城','宮城県','青葉区','仙台市青葉区','立町','仙台立町','国分町周辺','国分町','晩翠通り周辺','広瀬通駅周辺','勾当台公園駅周辺','大町西公園駅周辺','青葉通一番町駅周辺'];
-const topicsJa=['鮨よねくら','寿司','鮨','握り寿司','刺身','海鮮料理','日本料理','寿司と日本酒','地酒','煮穴子の炙り','海鮮茶碗蒸し','寿司のコース','寿司の電話予約','寿司店へのアクセス'];
+const topicsJa=["鮨よねくら｜仙台 国分町 寿司",'寿司','鮨','握り寿司','刺身','海鮮料理','日本料理','寿司と日本酒','地酒','煮穴子の炙り','海鮮茶碗蒸し','寿司のコース','寿司の電話予約','寿司店へのアクセス'];
 export const keywordsJa=areasJa.flatMap(a=>topicsJa.map(t=>`${a}の${t}`));
 const areasEn=['Sendai','Sendai City','Miyagi','Miyagi Prefecture','Aoba Ward','Aoba-ku Sendai','Tachimachi','Tachimachi Sendai','Kokubuncho area','Kokubuncho','Bansui-dori area','Hirose-dori Station area','Kotodai-koen Station area','Omachi Nishi-koen Station area','Aoba-dori Ichibancho Station area'];
 const topicsEn=['Sushi Yonekura','sushi restaurant','nigiri sushi','sashimi','Japanese cuisine','seafood restaurant','sushi and sake','local sake','seared conger eel','seafood chawanmushi','sushi course','restaurant reservations','restaurant opening hours','restaurant directions'];
